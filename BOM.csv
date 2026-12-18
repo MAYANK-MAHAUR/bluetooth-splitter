@@ -1,0 +1,13 @@
+Item,Qty,Unit cost,Description,Link
+ESP32 DevKit V1 30-Pin,1,₹375.00,ESP-WROOM-32 MCU and Bluetooth Classic A2DP receiver,https://quartzcomponents.com/products/esp32-30-pin-development-board-with-wi-fi-and-bluetooth
+PCM5102A I2S DAC Module,1,₹269.00,GY-PCM5102 stereo digital-to-analog audio converter,https://robu.in/product/gy-pcm5102-i2s-player-module/
+KCX_BT_EMITTER Bluetooth Transmitter,2,₹310.00,5V stereo Bluetooth audio transmitter with UART AT control,https://www.gtechaudios.com/index.php?route=product/product&product_id=159
+0.96 inch SSD1306 I2C OLED Display,1,₹144.00,128x64 4-pin I2C screen for pairing menu and channel status,https://quartzcomponents.com/products/oled-display-0-96-inch-i2c-interface-4-pin-blue-ssd1306
+USB Type-C Breakout Board (Downstream),1,₹99.00,5V USB-C power input board with onboard 5.1k CC resistors,https://robu.in/product/usb-type-c-breakout-board-downstream-connection/
+6x6x5mm Tactile Push Button Switch,4,₹3.00,4-pin through-hole UI buttons for Up / Down / Pair / Play-Pause,https://quartzcomponents.com/products/tactile-push-button-switch-6-6-5
+3mm Indicator LED,2,₹2.00,Hardware Bluetooth link status LEDs for Channel 1 and Channel 2,https://quartzcomponents.com/products/3mm-led-orange-color
+Resistor Combo Kit (1/4W 150 pcs),1,₹78.00,Provides 330R LED resistors plus 10k and 4.7k audio divider resistors,https://quartzcomponents.com/products/resistor-combo
+100uF 16V Electrolytic Capacitor,2,₹3.00,Bulk power decoupling caps (one per KCX_BT_EMITTER module),https://quartzcomponents.com/products/6v-100uf-electrolytic-capacitor
+100nF (0.1uF) Ceramic Capacitor (Pack of 5),1,₹10.00,High-frequency power rail decoupling capacitors,https://quartzcomponents.com/products/10000-pf-0-1uf-ceramic-capacitor
+40-Pin 2.54mm Female Pin Header Strip,2,₹12.00,Cut to length to socket ESP32 / PCM5102A / OLED onto custom PCB,https://quartzcomponents.com/products/40-pin-straight-female-berg-strips
+M3 x 8mm Nylon Screw (Pack of 5),1,₹8.00,Fasteners for assembling the 3D-printed enclosure,https://quartzcomponents.com/products/m3-x-8mm-nylon-cheese-head-screw-pack-of-10
