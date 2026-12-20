@@ -1,13 +1,26 @@
-Item,Qty,Unit cost,Description,Link
-ESP32 DevKit V1 30-Pin,1,₹375.00,ESP-WROOM-32 MCU and Bluetooth Classic A2DP receiver,https://quartzcomponents.com/products/esp32-30-pin-development-board-with-wi-fi-and-bluetooth
-PCM5102A I2S DAC Module,1,₹269.00,GY-PCM5102 stereo digital-to-analog audio converter,https://robu.in/product/gy-pcm5102-i2s-player-module/
-KCX_BT_EMITTER Bluetooth Transmitter,2,₹310.00,5V stereo Bluetooth audio transmitter with UART AT control,https://www.gtechaudios.com/index.php?route=product/product&product_id=159
-0.96 inch SSD1306 I2C OLED Display,1,₹144.00,128x64 4-pin I2C screen for pairing menu and channel status,https://quartzcomponents.com/products/oled-display-0-96-inch-i2c-interface-4-pin-blue-ssd1306
-USB Type-C Breakout Board (Downstream),1,₹99.00,5V USB-C power input board with onboard 5.1k CC resistors,https://robu.in/product/usb-type-c-breakout-board-downstream-connection/
-6x6x5mm Tactile Push Button Switch,4,₹3.00,4-pin through-hole UI buttons for Up / Down / Pair / Play-Pause,https://quartzcomponents.com/products/tactile-push-button-switch-6-6-5
-3mm Indicator LED,2,₹2.00,Hardware Bluetooth link status LEDs for Channel 1 and Channel 2,https://quartzcomponents.com/products/3mm-led-orange-color
-Resistor Combo Kit (1/4W 150 pcs),1,₹78.00,Provides 330R LED resistors plus 10k and 4.7k audio divider resistors,https://quartzcomponents.com/products/resistor-combo
-100uF 16V Electrolytic Capacitor,2,₹3.00,Bulk power decoupling caps (one per KCX_BT_EMITTER module),https://quartzcomponents.com/products/6v-100uf-electrolytic-capacitor
-100nF (0.1uF) Ceramic Capacitor (Pack of 5),1,₹10.00,High-frequency power rail decoupling capacitors,https://quartzcomponents.com/products/10000-pf-0-1uf-ceramic-capacitor
-40-Pin 2.54mm Female Pin Header Strip,2,₹12.00,Cut to length to socket ESP32 / PCM5102A / OLED onto custom PCB,https://quartzcomponents.com/products/40-pin-straight-female-berg-strips
-M3 x 8mm Nylon Screw (Pack of 5),1,₹8.00,Fasteners for assembling the 3D-printed enclosure,https://quartzcomponents.com/products/m3-x-8mm-nylon-cheese-head-screw-pack-of-10
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"C1, C2";"CP_Radial_D5.0mm_P2.50mm";2;"100uF";;;
+2;"C3, C4, C5";"C_Disc_D5.0mm_W2.5mm_P2.50mm";3;"100nF";;;
+3;"D1";"LED_D3.0mm";1;"LED_BT1";;;
+4;"D2";"LED_D3.0mm";1;"LED_BT2";;;
+5;"J1";"PinHeader_1x06_P2.54mm_Vertical";1;"USB_C_Breakout";;;
+6;"J2";"PinHeader_1x15_P2.54mm_Vertical";1;"ESP32_LEFT";;;
+7;"J3";"PinHeader_1x15_P2.54mm_Vertical";1;"ESP32_RIGHT";;;
+8;"J4";"PinHeader_1x06_P2.54mm_Vertical";1;"PCM5102_DIG";;;
+9;"J5";"PinHeader_1x03_P2.54mm_Vertical";1;"PCM5102_AUD";;;
+10;"J6";"PinHeader_1x04_P2.54mm_Vertical";1;"OLED_SSD1306";;;
+11;"J7";"PinHeader_1x08_P2.54mm_Vertical";1;"KCX_BT_1";;;
+12;"J8";"PinHeader_1x08_P2.54mm_Vertical";1;"KCX_BT_2";;;
+13;"J9";"PinHeader_1x06_P2.54mm_Vertical";1;"CHG_BOOST_MHCD42";;;
+14;"J10";"JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical";1;"LIPO_2000mAh";;;
+15;"J11";"PinHeader_1x06_P2.54mm_Vertical";1;"PCM5102_2_DIG";;;
+16;"J12";"PinHeader_1x03_P2.54mm_Vertical";1;"PCM5102_2_AUD";;;
+17;"R1, R10, R12, R14";"R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal";4;"4.7k";;;
+18;"R2, R3";"R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal";2;"330";;;
+19;"R5, R9, R11, R13";"R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal";4;"10k";;;
+20;"R6, R7";"R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal";2;"100k";;;
+21;"SW1";"SW_PUSH_6mm";1;"BTN_UP";;;
+22;"SW2";"SW_PUSH_6mm";1;"BTN_DOWN";;;
+23;"SW3";"SW_PUSH_6mm";1;"BTN_SELECT";;;
+24;"SW4";"SW_PUSH_6mm";1;"BTN_BACK";;;
+25;"SW5";"PinHeader_1x03_P2.54mm_Vertical";1;"SW_PWR";;;
