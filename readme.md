@@ -14,10 +14,11 @@ The plan was simple: esp32 grabs audio over a2dp, splits it into two pcm5102a da
 
 # Designing the PCB
 
-I did the schematic and pcb in kicad
+I did the schematic and pcb in kicad. it took very long time ngl fried my brain
 
 ![Schematic](photos/Schematic.png)
 ![pcb layout](photos/pcblayout.png)
+* wiring and solving drc errors took me ages
 ![pcb 3D](photos/pcb3d.png)
 
 ## Designing the Case 
