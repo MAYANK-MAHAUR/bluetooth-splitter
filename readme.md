@@ -51,6 +51,38 @@ Built a cleanly compiled firmware it handles delays between two channels and dri
 
 full parts list with prices and links in ['BOM.csv'](BOM.csv)
 
+## BOM
+
+full breakdown with designators and INR prices is in [`BOM.csv`](BOM.csv).
+
+| Part | Qty | Link | Price (USD) |
+| :--- | :---: | :--- | :---: |
+| 30-Pin ESP32 Dev Board (CH9102X Type-C) | 1 | [Robu.in](https://robu.in/product/30pin-ch9102x-esp-32-wifibluetooth-development-board-with-type-c-usb-interface/) | $4.85 |
+| GY-PCM5102A I2S DAC Module | 2 | [Robu.in](https://robu.in/product/gy-pcm5102-i2s-player-module/) | $5.82 |
+| KCX_BT_EMITTER Bluetooth Audio TX Module | 2 | [GTech Audios](https://www.gtechaudios.com/index.php?route=product/product&product_id=159) | $6.71 |
+| 0.96" SSD1306 I2C OLED (4-Pin White) | 1 | [Robu.in](https://robu.in/product/0-96-inch-i2c-iic-oled-lcd-module-4pin-with-vcc-gnd-white/) | $2.26 |
+| 3.7V 2000mAh 1S LiPo Battery (103450 JST) | 1 | [Robu.in](https://robu.in/product/nova-103450-2000mah-3-7v-lipo-battery-pack/) | $3.56 |
+| MH-CD42 5V 2A LiPo Charger & Boost | 1 | [iFuture Tech](https://ifuturetech.org/product/mh-cd42-lithium-battery-charge-discharge-protection-module-5v-2a/) | $0.49 |
+| USB Type-C Breakout Board | 1 | [Robu.in](https://robu.in/product/usb-type-c-breakout-board-downstream-connection/) | $1.07 |
+| 100uF 25V Electrolytic Capacitor | 2 | [Robu.in](https://robu.in/product/100uf-25v-electrolytic-capacitor-pack-of-10/) | $0.09 |
+| 100nF 50V Ceramic Disc Capacitor | 3 | [Robu.in](https://robu.in/product/100nf-50v-disc-capacitor/) | $0.03 |
+| 3mm Red DIP LED | 2 | [Robu.in](https://robu.in/product/3mm-red-dip-led-pack-of-50/) | $0.02 |
+| 4.7k Ohm 1/4W Resistor | 4 | [Robu.in](https://robu.in/product/4-7k-ohm-0-25w-metal-film-resistor-pack-of-100/) | $0.01 |
+| 330 Ohm 1/4W Resistor | 2 | [Robu.in](https://robu.in/product/330-ohm-0-25w-metal-film-resistor-pack-of-100/) | $0.01 |
+| 10k Ohm 1/4W Resistor | 4 | [Robu.in](https://robu.in/product/10k-ohm-0-25w-metal-film-resistor-pack-of-100/) | $0.01 |
+| 100k Ohm 1/4W Resistor | 2 | [Robu.in](https://robu.in/product/100k-ohm-0-25w-metal-film-resistor-pack-of-100/) | $0.01 |
+| 6x6x5mm Tactile Push Button (Pack of 10) | 1 | [Robu.in](https://robu.in/product/6x6x5-tactile-push-button-switch/) | $0.21 |
+| SS-12D00 3-Pin SPDT Slide Switch | 1 | [Robu.in](https://robu.in/product/1-month-warranty-255/) | $0.02 |
+| 2.54mm 1x40 Female Pin Header Strip | 3 | [Robu.in](https://robu.in/product/2-54mm-1x40-pin-female-single-row-header-strip-pack-of-10/) | $0.39 |
+| 2.54mm 1x40 Male Pin Header Strip | 1 | [Robu.in](https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-long-header-strip-pack-of-3/) | $0.15 |
+| 10cm F-F DuPont Jumper Wires (40 Pcs) | 1 | [Robu.in](https://robu.in/product/10cm-female-female-breadboard-jumper-dupont-2-54mm-1p-1p-cable-40-pcs/) | $0.51 |
+| M3x8mm Nylon Screws (Pack of 50) | 1 | [Robu.in](https://robu.in/product/m38mm-nylon-screw-50-pcs/) | $0.76 |
+| JST PH 2.0mm 2-Pin Vertical Header | 1 | Add link (or solder direct) | $TBD |
+| Custom 2-Layer PCB (5 Pcs, incl. GST/shipping) | 1 | [WHYPCB](https://www.whypcb.com/) | $16.24 |
+| 3D-Printed 2-Part Case (PLA) | 1 | [Robu 3D Print](https://robu.in/product/3d-printing-service1/) | $TBD |
+| Store Shipping (GTech + iFuture) | 1 | - | $TBD |
+| **Total (excl. TBD)** | | | **$43.22** |
+
 ## What i learnt
 
 way too much about hardware stuff initially i was more into software. learned onshape kicad!!
