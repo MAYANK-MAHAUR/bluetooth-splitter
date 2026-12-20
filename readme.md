@@ -31,10 +31,17 @@ made a 2 part case in onshape with m3 standoffs.
 
 Here is my [Onshape Model](https://cad.onshape.com/documents/706ae986598f1b1af0d973d4/w/f82db2ffb539777013817328/e/a99b35e24c0587a8bbaa4c65?renderMode=0&uiState=6b2806bbffe9cc8ee200dd10)
 
+## How to use
+
+flip the side power switch (`SW5`) on pair your phone to `BT-Splitter V2`, and hit play. press `SEL` to open the oled menu, go to `Pair CH1` and `Pair CH2`, and pick both earbuds from the scan list so they play together on the home screen `UP`/`DOWN` skip tracks, `BACK` toggles play/pause, and `SEL` opens settings where you can change each bud's volume or tweak the sync/video delay if one side lags behind
 
 # Off PCB wiring
 
 almost everything sits right on the pcb - only the oled, libo, usb-c and power switch connect off-pcb.
+![Off-PCB wiring 1](photos/offpcb-1.png)
+![Off-PCB wiring 2](photos/offpcb-2.png)
+![Off-PCB wiring 3](photos/offpcb-3.png)
+![Off-PCB wiring 4](photos/offpcb-4.png)
 
 ## Firmware
 
