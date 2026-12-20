@@ -1,26 +1,26 @@
-"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
-1;"C1, C2";"CP_Radial_D5.0mm_P2.50mm";2;"100uF";;;
-2;"C3, C4, C5";"C_Disc_D5.0mm_W2.5mm_P2.50mm";3;"100nF";;;
-3;"D1";"LED_D3.0mm";1;"LED_BT1";;;
-4;"D2";"LED_D3.0mm";1;"LED_BT2";;;
-5;"J1";"PinHeader_1x06_P2.54mm_Vertical";1;"USB_C_Breakout";;;
-6;"J2";"PinHeader_1x15_P2.54mm_Vertical";1;"ESP32_LEFT";;;
-7;"J3";"PinHeader_1x15_P2.54mm_Vertical";1;"ESP32_RIGHT";;;
-8;"J4";"PinHeader_1x06_P2.54mm_Vertical";1;"PCM5102_DIG";;;
-9;"J5";"PinHeader_1x03_P2.54mm_Vertical";1;"PCM5102_AUD";;;
-10;"J6";"PinHeader_1x04_P2.54mm_Vertical";1;"OLED_SSD1306";;;
-11;"J7";"PinHeader_1x08_P2.54mm_Vertical";1;"KCX_BT_1";;;
-12;"J8";"PinHeader_1x08_P2.54mm_Vertical";1;"KCX_BT_2";;;
-13;"J9";"PinHeader_1x06_P2.54mm_Vertical";1;"CHG_BOOST_MHCD42";;;
-14;"J10";"JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical";1;"LIPO_2000mAh";;;
-15;"J11";"PinHeader_1x06_P2.54mm_Vertical";1;"PCM5102_2_DIG";;;
-16;"J12";"PinHeader_1x03_P2.54mm_Vertical";1;"PCM5102_2_AUD";;;
-17;"R1, R10, R12, R14";"R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal";4;"4.7k";;;
-18;"R2, R3";"R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal";2;"330";;;
-19;"R5, R9, R11, R13";"R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal";4;"10k";;;
-20;"R6, R7";"R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal";2;"100k";;;
-21;"SW1";"SW_PUSH_6mm";1;"BTN_UP";;;
-22;"SW2";"SW_PUSH_6mm";1;"BTN_DOWN";;;
-23;"SW3";"SW_PUSH_6mm";1;"BTN_SELECT";;;
-24;"SW4";"SW_PUSH_6mm";1;"BTN_BACK";;;
-25;"SW5";"PinHeader_1x03_P2.54mm_Vertical";1;"SW_PWR";;;
+Item,Designator,Qty,Unit Price (INR),Total (INR),Total (USD),Supplier,Link,Notes
+30-Pin ESP32 Dev Board (CH9102X Type-C),"J2, J3",1,448.00,448.00,4.85,Robu.in,https://robu.in/product/30pin-ch9102x-esp-32-wifibluetooth-development-board-with-type-c-usb-interface/,Main MCU (A2DP RX + Dual I2S + OLED)
+GY-PCM5102A I2S DAC Module,"J4, J5, J11, J12",2,269.00,538.00,5.82,Robu.in,https://robu.in/product/gy-pcm5102-i2s-player-module/,Dual independent I2S DACs (CH1 & CH2)
+KCX_BT_EMITTER Bluetooth Audio TX Module,"J7, J8",2,310.00,620.00,6.71,GTech Audios,https://www.gtechaudios.com/index.php?route=product/product&product_id=159,Dual UART BT audio transmitters
+0.96 inch SSD1306 I2C OLED (4-Pin White),J6,1,209.00,209.00,2.26,Robu.in,https://robu.in/product/0-96-inch-i2c-iic-oled-lcd-module-4pin-with-vcc-gnd-white/,UI display (off-PCB via jumper wires)
+3.7V 2000mAh 1S LiPo Battery (103450 JST),J10,1,329.00,329.00,3.56,Robu.in,https://robu.in/product/nova-103450-2000mah-3-7v-lipo-battery-pack/,Built-in protection PCB + 2-pin JST
+MH-CD42 5V 2A LiPo Charger & Boost Module,J9,1,45.00,45.00,0.49,iFuture Technology,https://ifuturetech.org/product/mh-cd42-lithium-battery-charge-discharge-protection-module-5v-2a/,1S charging + 5V boost rail
+USB Type-C Breakout Board (Downstream),J1,1,99.00,99.00,1.07,Robu.in,https://robu.in/product/usb-type-c-breakout-board-downstream-connection/,5V charging input (5.1k CC resistors)
+100uF 25V Radial Electrolytic Capacitor,"C1, C2",2,4.02,8.04,0.09,Robu.in,https://robu.in/product/100uf-25v-electrolytic-capacitor-pack-of-10/,5V rail bulk decoupling
+100nF 50V Ceramic Disc Capacitor,"C3, C4, C5",3,1.03,3.09,0.03,Robu.in,https://robu.in/product/100nf-50v-disc-capacitor/,ADC & DAC decoupling
+3mm Red DIP LED,"D1, D2",2,0.90,1.80,0.02,Robu.in,https://robu.in/product/3mm-red-dip-led-pack-of-50/,BT1 & BT2 status LEDs
+4.7k Ohm 0.25W Axial Metal Film Resistor,"R1, R10, R12, R14",4,0.30,1.20,0.01,Robu.in,https://robu.in/product/4-7k-ohm-0-25w-metal-film-resistor-pack-of-100/,Audio attenuator shunt
+330 Ohm 0.25W Axial Metal Film Resistor,"R2, R3",2,0.30,0.60,0.01,Robu.in,https://robu.in/product/330-ohm-0-25w-metal-film-resistor-pack-of-100/,Status LED current limiters
+10k Ohm 0.25W Axial Metal Film Resistor,"R5, R9, R11, R13",4,0.30,1.20,0.01,Robu.in,https://robu.in/product/10k-ohm-0-25w-metal-film-resistor-pack-of-100/,Audio attenuator series
+100k Ohm 0.25W Axial Metal Film Resistor,"R6, R7",2,0.30,0.60,0.01,Robu.in,https://robu.in/product/100k-ohm-0-25w-metal-film-resistor-pack-of-100/,LiPo ADC voltage divider
+6x6x5mm Tactile Push Button (Pack of 10),"SW1, SW2, SW3, SW4",1,19.00,19.00,0.21,Robu.in,https://robu.in/product/6x6x5-tactile-push-button-switch/,Uses 4 (UP/DN/SEL/BACK)
+SS-12D00 3-Pin SPDT Slide Switch,SW5,1,1.61,1.61,0.02,Robu.in,https://robu.in/product/1-month-warranty-255/,Main power switch
+2.54mm 1x40 Female Pin Header Strip,"J1-J9, J11-J12",3,12.00,36.00,0.39,Robu.in,https://robu.in/product/2-54mm-1x40-pin-female-single-row-header-strip-pack-of-10/,80 socket pins needed + cut allowance
+2.54mm 1x40 Male Pin Header Strip,"J6, SW5, Modules",1,14.00,14.00,0.15,Robu.in,https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-long-header-strip-pack-of-3/,For OLED header & breakout pins
+10cm Female-to-Female DuPont Wires (40 Pcs),J6-OLED,1,47.00,47.00,0.51,Robu.in,https://robu.in/product/10cm-female-female-breadboard-jumper-dupont-2-54mm-1p-1p-cable-40-pcs/,Off-PCB OLED wiring
+M3x8mm Nylon Screws (Pack of 50),"H1, H2, H3, H4",1,70.00,70.00,0.76,Robu.in,https://robu.in/product/m38mm-nylon-screw-50-pcs/,Mounts PCB to 4x case standoffs
+JST PH 2.0mm 2-Pin Vertical PCB Header,J10,1,TBD,TBD,TBD,TBD,ADD_LINK_OR_SOLDER_DIRECT,Matches B2B-PH-K footprint (~INR 10)
+Custom 2-Layer PCB (5 Pcs 100x100mm),PCB,1,1500.00,1500.00,16.24,WHYPCB (JLCPCB India),https://www.whypcb.com/,All-inclusive INR (PCB + shipping + GST + customs)
+3D-Printed 2-Part Case (PLA),Case,1,TBD,TBD,TBD,Robu 3D Print / Local,https://robu.in/product/3d-printing-service1/,Upload both STLs for quote (or set 0 if owned)
+Shipping & Handling (India Stores),-,1,TBD,TBD,TBD,Robu / GTech / iFuture,-,Add actual checkout shipping before submit
+TOTAL (Excl. TBD rows),-,,-,3992.14,43.21,,,Parts ₹2492.14 ($26.97) + PCB ₹1500.00 ($16.24)
