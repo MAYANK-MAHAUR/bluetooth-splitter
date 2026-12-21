@@ -1,5 +1,10 @@
+<div align="center">
+
 **HIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!**
 
+![Bluetooth Splitter PCB](<photos/Screenshot 2026-12-20 223847.png>)
+
+</div>
 
 # bluetooth-splitter
 
@@ -77,7 +82,7 @@ full breakdown with designators and INR prices is in [`BOM.csv`](BOM.csv).
 | 2.54mm 1x40 Male Pin Header Strip | 1 | [Robu.in](https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-long-header-strip-pack-of-3/) | $0.15 |
 | 10cm F-F DuPont Jumper Wires (40 Pcs) | 1 | [Robu.in](https://robu.in/product/10cm-female-female-breadboard-jumper-dupont-2-54mm-1p-1p-cable-40-pcs/) | $0.51 |
 | M3x8mm Nylon Screws (Pack of 50) | 1 | [Robu.in](https://robu.in/product/m38mm-nylon-screw-50-pcs/) | $0.76 |
-| JST PH 2.0mm 2-Pin Vertical Header | 1 | Add link (or solder direct) | $TBD |
+| JST PH 2.0mm 2-Pin Vertical Header | 1 | - | $TBD |
 | Custom 2-Layer PCB (5 Pcs, incl. GST/shipping) | 1 | [WHYPCB](https://www.whypcb.com/) | $16.24 |
 | 3D-Printed 2-Part Case (PLA) | 1 | [Robu 3D Print](https://robu.in/product/3d-printing-service1/) | $TBD |
 | Store Shipping (GTech + iFuture) | 1 | - | $TBD |
